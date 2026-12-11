@@ -1,0 +1,5 @@
+*.log
+.env
+*.tfstate
+*.tfstate.backup
+.terraform/
